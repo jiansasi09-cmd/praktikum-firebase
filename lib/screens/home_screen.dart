@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import '../services/api_service.dart';
 import '../models/article_model.dart';
 import 'detail_screen.dart';
-import 'favorite_screen.dart';
 
 class HomeScreen extends StatefulWidget {
   @override
